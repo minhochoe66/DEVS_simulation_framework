@@ -1,0 +1,18 @@
+{
+    "fileName": "training",
+    "trainingOccupancy": [0.0, 0.05, 0.15, 0.25],
+    "trainingObstacles": [0, 30],
+    "trainingDistance": [8.0, 60.0],
+    "trainingBand": [null, 8.0],
+    "trainingReward": [1.0, 0.01, 0.5, 20.0, 50.0],
+    "trainingSteps": 1200,
+    "trainingTimesteps": 1000000,
+    "trainingSeeds": [1, 2, 3],
+    "validationEpisodes": 200,
+    "network": [256, 256],
+    "learningRate": 0.0003,
+    "bufferSize": 1000000,
+    "batchSize": 256,
+    "discount": 0.99,
+    "softUpdate": 0.005
+}

@@ -1,0 +1,16 @@
+{
+    "fileName": "setup",
+    "numVehicles": 5,
+    "numJob": 20,
+    "numStages": 2,
+    "gpp": "Theta_star",
+    "lpp": "MPC",
+    "seed": 1,
+    "monteCarlo": 30,
+    "fleets": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "combinations": [["Theta_star", "MPC"], ["A_star", "MPC"], ["Theta_star", "SAC"]],
+    "processTimeSpread": 0.5,
+    "maxTime": 20000,
+    "isTerminalOn": false,
+    "trajectoryFile": null
+}

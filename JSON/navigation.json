@@ -1,0 +1,20 @@
+{
+    "fileName": "navigation",
+    "mapSize": 50,
+    "start": [5, 45],
+    "goal": [45, 5],
+    "keepOut": 6.0,
+    "boxSize": [3.0, 8.0],
+    "occupancyLevels": [0.05, 0.15, 0.25],
+    "sparseObstacles": [3, 5, 7],
+    "denseObstacles": [20, 25, 30],
+    "combinationOccupancy": 0.15,
+    "obstacleSpeed": [0.2, 0.8],
+    "obstacleTurnTime": 5.0,
+    "blockSize": 5.0,
+    "passageWidth": 10.0,
+    "triggerDistance": 10.0,
+    "timeLimit": 300,
+    "replications": 30,
+    "seed": 1
+}

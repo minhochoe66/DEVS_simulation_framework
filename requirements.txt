@@ -1,0 +1,10 @@
+# Runtime dependencies of the simulation, the experiments and the analysis.
+# The article was produced with numpy 2.4.5, scipy 1.17.1, shapely 2.1.2,
+# matplotlib 3.10.9, pandas 3.0.6 and statsmodels 0.15.0 on Python 3.11.6.
+
+numpy>=1.24
+scipy>=1.10
+shapely>=2.0
+matplotlib>=3.7
+pandas>=2.0
+statsmodels>=0.14
